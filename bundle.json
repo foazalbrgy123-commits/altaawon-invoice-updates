@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "1.1.1",
+  "updatedAt": "2026-12-23T21:49:59Z",
+  "minAppVersionCode": 2,
+  "descriptionAr": "حزمة التحديث المباشر الأولى عبر خادم GitHub Pages الدائم.",
+  "auditRules": {
+    "rulesVersion": "1.1.1",
+    "defaultPriceWarningPercent": 5.0,
+    "defaultPriceCriticalPercent": 15.0,
+    "defaultMathToleranceMinor": 100,
+    "fuzzyMatchThreshold": 0.8,
+    "crossUnitStrictThreshold": 0.96,
+    "enableDuplicateDetection": true
+  },
+  "parserRules": {
+    "rulesVersion": "1.1.1",
+    "defaultOcrLanguage": "ara+eng",
+    "defaultEnhancementMode": "AUTO_CONTRAST"
+  },
+  "dynamicUi": {
+    "uiVersion": "1.1.1",
+    "headerTitle": "مدقق فواتير التعاون",
+    "headerSubtitle": "تموينات التعاون للمواد الغذائية والبهارات",
+    "banner": {
+      "id": "live-github-pages-111",
+      "title": "خادم التحديث المباشر متصل ويعمل",
+      "message": "تم استلام الإعدادات وقواعد التدقيق مباشرة من خادم GitHub Pages عبر HTTPS دون إعادة تثبيت التطبيق.",
+      "severity": "SUCCESS",
+      "enabled": true
+    },
+    "quickTips": [
+      "صوّر الفاتورة على سطح مستوٍ بإضاءة متساوية للحصول على أعلى دقة عربية.",
+      "اضغط (فحص وتحديث الإعدادات الآن) في الإعدادات لجلب آخر القواعد والإرشادات."
+    ],
+    "showSampleDataButton": true,
+    "showPriceChart": true,
+    "autoBackupBeforeUpdate": true,
+    "maxAutoBackups": 5
+  },
+  "geminiConfig": {
+    "configVersion": "1.1.1",
+    "model": "gemini-2.5-pro",
+    "promptVersion": "1.1.1",
+    "notesAr": "تعليمات التطوير المحدثة من خادم GitHub Pages",
+    "systemInstructions": [
+      "Always protect user invoice data and write explicit Room migrations.",
+      "Use exact fixed-point MoneyMath for all currency and weight calculations.",
+      "Validate remote bundles via SHA-256 and RemoteConfigValidator before activation.",
+      "Keep Android app fully functional offline with last-known-good rollback."
+    ]
+  },
+  "versionManifest": {
+    "latestVersionCode": 3,
+    "latestVersionName": "1.1.1",
+    "minSupportedVersionCode": 1,
+    "forceUpdate": false,
+    "releaseNotesAr": "إصدار 1.1.1 — ربط التطبيق تلقائياً بخادم التحديثات المباشرة على GitHub Pages مع إصلاحات التحويلات وحماية البيانات.",
+    "apkDownloadUrl": "https://github.com/foazalbrgy123-commits/altaawon-invoice-updates/releases/download/v1.1.1/AlTaawon-Invoice-Auditor-v1.1.1-arm64-release.apk",
+    "apkSha256": "37cdd037f3a8e3827743511077994d77011368ff1226fc588a42a193d0a1116f",
+    "publishedAt": "2026-12-23T21:49:59Z"
+  }
+}

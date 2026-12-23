@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "1.1.1",
+  "bundleUrl": "bundle.json",
+  "bundleSha256": "6d8c696cc53505eaf2dbbeef7d19db77c2d5d20c3dcf0779154b8e2c902eeb8b",
+  "minAppVersionCode": 2,
+  "publishedAt": "2026-12-23T21:49:59Z",
+  "releaseNotesAr": "حزمة التحديث المباشر الأولى عبر خادم GitHub Pages الدائم.",
+  "versionManifest": {
+    "latestVersionCode": 3,
+    "latestVersionName": "1.1.1",
+    "minSupportedVersionCode": 1,
+    "forceUpdate": false,
+    "releaseNotesAr": "إصدار 1.1.1 — ربط التطبيق تلقائياً بخادم التحديثات المباشرة على GitHub Pages مع إصلاحات التحويلات وحماية البيانات.",
+    "apkDownloadUrl": "https://github.com/foazalbrgy123-commits/altaawon-invoice-updates/releases/download/v1.1.1/AlTaawon-Invoice-Auditor-v1.1.1-arm64-release.apk",
+    "apkSha256": "37cdd037f3a8e3827743511077994d77011368ff1226fc588a42a193d0a1116f",
+    "publishedAt": "2026-12-23T21:49:59Z"
+  }
+}
